@@ -1,11 +1,15 @@
 # Hi, I'm Jerry 👋
 
-I'm a second-year Computer Science co-op student at UBC and a software engineering intern at **CaterDash**.
+I’m a second-year Computer Science student at the University of British Columbia.
 
-I'm building [Mini Mailroom](https://github.com/jwangg07/Mini-Mailroom), a pixel-art Gmail client where you write emails at a desk and organize them in a filing cabinet.
+I like automating everyday tasks and experimenting with AI. 
+Currently,
+- Software Engineering Intern at CaterDash 
+- Building [Mini Mailroom](https://github.com/jwangg07/Mini-Mailroom), a Gmail client that turns your inbox into a pixel-art post office.
 
-I also built [UBCSchedules](https://ubcschedules.vercel.app/) to find conflict-free timetables for UBC courses.
+Previously,
+- Built [UBCSchedules](https://ubcschedules.vercel.app/) to find conflict-free timetables for UBC courses.
 
-Ask me about Minesweeper, Tetris, or volleyball.
+Ask me about [Tetris](https://ch.tetr.io/u/jewwey) or [Minesweeper](https://minesweeper.online/player/24734071)
 
 [Portfolio](https://jerrywang.tech) · [Email](mailto:wangjerry1007@gmail.com)
